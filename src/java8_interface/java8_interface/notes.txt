@@ -1,0 +1,46 @@
+// In java 8+ the main change in interface is that we can write normal method using default and static keyword.
+
+
+So it means:
+// we can create a sub-class which inherits the interface using implements keyword
+// default and static method difference in interface
+default Method in interface => We can access the default method of the interface by creating an object of the class
+static Method in interface => As static belongs to the interface/class , not to the particular object , because it's memory is allocated in memory one time. So we can access the static method using interfaceName.methodName
+
+Note:
+1 => // In interface we cannot inherit the interface static method in the sub-class  as static belongs to the interface/class, not to the object of the sub-class.Also the static method of interface cannot be inherited and called from sub-class either it be through object or through subClassName.staticMethodName, in both the case in interface it will not work.
+// But in the case of classwhat we can do is we can access the static method of class using subClassName.staticMethodName
+
+2 => Functional Interface: Interface which has exactly one abstract method , and default and static method can be more than one.
+* Categories of functional interface
+1 => cosumer functional interface (example : void display(int a))
+2 => supplier functional interface (example : void display())
+3 => predicate functional interface (example : boolean display(int a))
+4 => function functional interface (example : int display(int a))
+
+
+// Generic class: In generic class we can decide what data should be provided to the variables and methods when we create a object of the class.
+
+
+// upcasting: We can create and store the object of subclass in the variable of a class. Example: A b = new B();
+
+// Anonymous class: A class which has body but does nto has class keyword and name. This is used when we want to create and store the data and method of the interface/class, here the object class/interface is not created  , instead the anaonymous class implements/extends the interface/class and store in the respective interface/class object variable.
+
+// lambda expression: The method which has no name. We can create lambda expression for only functional interface ( the interface which has exactly one abstract method). Whatever we write into this lambda expression will written directly inside the body of interface abstract method. then we can call it using the interface variable and abstract method name ( i.e, interfaceName.abstractMehodName)
+
+
+
+
+
+
+
+
+// Explanation 2:
+// In Java 8+ the main change in interface is that we can write normal (concrete) methods using default and static keyword. So it means:
+// we can create an implementing class which implements the interface using implements keyword
+// default and static method difference in interface
+// default Method in interface => We can access the default method of the interface by creating an object of the implementing class (and it can be overridden)
+// static Method in interface => As static belongs to the interface/class, not to the particular object, because its memory is allocated in memory one time. So we can access the static method using interfaceName.methodName
+// Note:
+// In interface we cannot inherit the interface static method in the implementing class as static belongs to the interface, not to the object of the implementing class. Also the static method of interface cannot be inherited and called from implementing class either through object or through implementingClassName.staticMethodName, in both cases in interface it will not work (compile error).
+// But in the case of a parent class, what we can do is we can access the static method of class using subClassName.staticMethodName (method hiding, not true inheritance).
