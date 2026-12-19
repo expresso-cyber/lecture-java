@@ -1,7 +1,5 @@
 package default_and_static_methods;
 
-import java.lang.reflect.Method;
-
 public class Normal_Method {
     // In java 8+ the main change in interface is that we can write normal method using default and static keyword.
    // So it means:
