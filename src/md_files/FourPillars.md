@@ -9,7 +9,7 @@
 - A **class** is a blueprint that defines fields and methods.
 - An **object** is an instance of a class.
 - A **field** stores data (state).
-- A **method** defines behaviour (an action).
+- A **method** defines behavior (an action).
 
 Example: `Pen` is a class. `yellowPen` and `greenPen` are separate objects created from that class.
 

@@ -6,10 +6,12 @@
 
 ### 1) Encapsulation
 * **Your Original Note:**
-  > Wrapping data members and member function in a single unit (i.e, class). We can write access modifiers on class properties (data members and member function) like `public`, `private`, `default`. `this` keyword is used for pointing the current class data members.
+  > Wrapping data members and member function in a single unit (i.e, class). We can write access modifiers on class properties (data members and member function) like `public`, `private`, `default` and `protected`. So basically we keep data members (fields/variables) `private` and accessing/updating them safely via `public` getters and setters (as shown in your `Person` class).
+
+* **Additional Note**: `this` keyword is used for pointing to the current class properties.
 * **Status:** **Mostly Correct**
 * **Corrections & Additions:**
-  * Java has **4** access modifiers, not 3—you missed **`protected`** (alongside `public`, `private`, and `default`).
+  * Java has **4** access modifiers (`public`, `private`,  `protected` and `default`).
   * True encapsulation also relies on **data hiding**: keeping variables `private` and accessing/updating them safely via `public` getters and setters (as shown in your `Person` class).
 
 ---
