@@ -4,7 +4,7 @@ public class Anonymous_Class {
     public static void main(String[] args) {
 
         /*
-        Anonymous class: A class which has body but does nto has class keyword and name. This is used when we want to create the store the data and method of the interface/class, here the object class/interface is not created  , instead the anaonymous class implements/extends the interface/class and store in the respective interface/class variable 
+        Anonymous class: A class which has body but does nto has class keyword and name. This is used when we want to create the store the data and method of the interface/class, here the object class/interface is not created  , instead the anonymous class implements/extends the interface/class and store in the respective interface/class variable
          */
         I i = new I() {
             public void show(){

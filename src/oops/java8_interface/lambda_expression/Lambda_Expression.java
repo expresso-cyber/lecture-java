@@ -4,7 +4,10 @@ import java.util.function.*;
 
 public class Lambda_Expression {
     public static void main(String[] args) {
-        // lambda expression: The method which has no name. We can create lambda expression for only functional interface ( the interface which has exactly one abstract method). Whatever we write into this lambda expression will written directly inside the body of interface abstract method. then we can call it using the interface variable and abstract method name ( i.e, interfaceName.abstractMehodName)
+        // lambda expression:
+        // The method which has no name.
+        // We can create lambda expression for only functional interface ( the interface which has exactly one abstract method).
+        // Whatever we write into this lambda expression will written directly into the body of interface abstract method. then we can call it using the interface variable and abstract method name ( i.e, interfaceName.abstractMethodName)
 
         I i = (a,b) -> a+b;
         System.out.println(i.add(20, 30));
@@ -21,7 +24,7 @@ public class Lambda_Expression {
  * I
  */
 interface I {
-    int add(int a,int b);    
+    int add(int a,int b);
 }
 
 /**

@@ -1,0 +1,61 @@
+// ArrayList for creating collection of similar elements, it has
+
+// Ways to Iterate, print and perform operation on an array
+// for loop
+// while loop
+// do while loop
+// for each
+// for in
+// Iterator : use to iterate over an array element on by one in a linear way
+// List Iterator : use to iterate over an array element , but this can iterate next by next and previous by previous too.
+// Iterator and ListIterator both has hasNext(), but ListIterator has hasNext() and hasPrevious() both
+
+
+// stream api class is introduced in java 8
+// stream api is used for iterating on array one by one, it has many methods like filter, toList and more...
+
+// upcasting in ArrayList , parent class of ArrayList<> is List class
+// List<Integer> list = new ArrayList<>();
+
+// we cannot convert normal array to list of array like Integer[] , List<Integer> using implicit casting and explicit casting
+
+// LinkedList: Every thing is same as ArrayList<>, but its implementation is different from ArrayList<>.
+Because: ArrayList stores elements in a contagious memory location means it stores elements in linear format.
+and LinkedList stores element in a non-contagious memory, which means anywhere in the memory , it stores the memory address of the next element to it and last element memory address is set to null.
+
+// Vector: Every thing is same as ArrayList<>, but it works synchronously and ArrayList works asynchronously so it means ArrayList do work faster than Vector
+
+
+
+
+
+Explanation 2:
+// ArrayList: Used for creating a dynamic collection of similar elements (using Generics).
+// Note: Works on Collections/Lists, not primitive arrays directly.
+// Ways to iterate, print, and perform operations on an ArrayList:
+// 1. for loop
+// 2. while loop
+// 3. do-while loop
+// 4. for-each loop (Enhanced for loop)
+// 5. Iterator: Iterates forward one by one in a linear way using hasNext() and next().
+// 6. ListIterator: Iterates both forward and backward using hasNext() and hasPrevious().
+// 7. Stream API (introduced in Java 8): Stream is an interface used to process elements
+// one by one using methods like filter(), map(), and toList().
+// Upcasting in ArrayList:
+// List is an interface (not a class) implemented by ArrayList.
+// List<Integer> list = new ArrayList<>();
+// Array to List conversion:
+// We cannot convert a normal array (like Integer[]) to List<Integer> using implicit
+// or explicit casting. Instead, we use methods like Arrays.asList(arr).
+// LinkedList vs ArrayList:
+// Both implement the List interface, so methods are mostly the same, but storage differs:
+// - ArrayList stores elements in contiguous memory locations like a dynamic array.
+// - LinkedList stores elements in non-contiguous memory locations (scattered in memory).
+// It uses a Doubly Linked List where each node stores the memory address of both the
+// previous and next element (first previous is null, last next is null).
+// Vector vs ArrayList:
+// Both have similar methods, but differ in thread safety:
+// - Vector is synchronized (thread-safe), meaning only one thread accesses it at a time,
+// making it slower.
+// - ArrayList is non-synchronized (not thread-safe), so there is no locking overhead,
+// making it faster.

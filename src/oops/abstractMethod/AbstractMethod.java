@@ -20,7 +20,7 @@ public interface AbstractMethod {
 	public static void main(String[] args) {
 		// Abstract Method:
 		// Method which do not have body, or we can say which is not defined, it is only declared
-		// we can declare the abstract method using abstract.
+		// we can only declare the abstract method.
 
 		// Abstract Class:
 		// Abstract method can be only created in the abstract class
