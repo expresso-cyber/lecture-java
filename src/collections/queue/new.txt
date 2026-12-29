@@ -1,0 +1,13 @@
+// queue
+// priority Queue has two types:
+min-heap => gives priority to min value
+max-heap => gives priority to max value
+// ArrayDeque<>
+
+// Set
+// HashSet - do not store duplicate values, it stores only unique values
+HashSet internally uses hash function to create the index number
+Basically Hashset stores unique element , by ignoring duplicate values and element shuffle
+
+
+// LinkedHastSet - each element stores previous and next element memory address and each element will be unique in this
