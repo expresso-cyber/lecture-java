@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="java8_interface">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/java8_interface/java8_interface.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

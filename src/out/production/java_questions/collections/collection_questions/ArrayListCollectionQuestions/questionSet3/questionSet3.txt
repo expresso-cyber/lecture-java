@@ -1,0 +1,5 @@
+11. Write a Java program to reverse elements in an array list.
+12. Write a Java program to extract a portion of an array list.
+13. Write a Java program to compare two array lists.
+14. Write a Java program that swaps two elements in an array list.
+15. Write a Java program to join two array lists.

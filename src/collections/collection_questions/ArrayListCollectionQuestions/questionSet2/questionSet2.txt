@@ -1,0 +1,5 @@
+6. Write a Java program to remove the third element from an array list.
+7. Write a Java program to search for an element in an array list.
+8. Write a Java program to sort a given array list.
+9. Write a Java program to copy one array list into another.
+10. Write a Java program to shuffle elements in an array list.

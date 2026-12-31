@@ -1,0 +1,31 @@
+// Exception Handling
+// Types of Exception
+// checked Exception: Compile time exception.
+// unchecked exception: Runtime Exception
+
+// Pure Error Exception: This exception is pure exception , this cannot be resolved using java
+
+
+note:
+// Runtime Exception examples:
+1) Performing any operation, on null throws nullPointerException
+2) Index out of bonds
+3) InputMismatchException
+4) Arithmetic exception
+
+// Compile time exception example
+1) IOException, SQLException, FIleNotFoundException
+
+* Parent exception is Throwable -> Exception
+                                   |       |
+                 Compile time exception   Runtime Exception
+
+
+
+// How to handle Exception
+==> using try/catch
+- we can write multiple catch block
+- Exception class in catch block should be the last catch block.
+- system.exit() is the only way to stop the finally block
+- we can write try without catch using try and finally
+- using return in all three block will result into the finally return because it will override the try return value

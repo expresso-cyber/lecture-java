@@ -1,0 +1,22 @@
+21. Write a Java program to replace the second element of an ArrayList with the specified element.
+22. Write a Java program to print all the elements of an ArrayList using the elements' position.
+23. Write a Java program that creates an ArrayList of strings and adds 7 unique words to it. Then, prompt the user to enter a word and search the ArrayList for that word. If the word is found in the ArrayList, remove it and print the updated ArrayList. If the word is not found, add it to the ArrayList and print the updated ArrayList.
+24. Write a Java program that creates an ArrayList of integers and adds 20 random numbers between 1 and 50 to it. Then, find and print the three smallest numbers in the ArrayList. Additionally, remove all occurrences of the smallest number from the ArrayList and print the updated ArrayList.
+25. Problem: Write a Java program that creates a LinkedList of integers and does the following:
+i) Adds 10 random numbers between 1 and 50 to the LinkedList.
+ii) Prints the LinkedList.
+iii) Calculates and prints the sum of all the numbers in the LinkedList.
+iV) Removes all even numbers from the LinkedList.
+V) Prints the updated LinkedList.
+
+26. Write a Java program that creates two LinkedLists of strings and does the following:
+
+i)Adds the following strings to the first LinkedList: "apple", "banana", "orange", "kiwi", "grape".
+ii)Adds the following strings to the second LinkedList: "mango", "papaya", "strawberry", "pineapple", "watermelon".
+iii)Prints both LinkedLists.
+iV)Combines the two LinkedLists into a new LinkedList.
+V)Prints the new LinkedList.
+Vi)Sorts the new LinkedList in alphabetical order.
+Vii)Prints the sorted LinkedList.
+Viii)Removes all the fruits that start with the letter "p" from the sorted LinkedList.
+iX)Prints the updated LinkedList.

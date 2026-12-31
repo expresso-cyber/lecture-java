@@ -1,0 +1,88 @@
+-------------------ArrayList---------------------------------------------------
+
+1. Write a Java program to create an array list, add some colors (strings) and print out the collection.
+2. Write a Java program to iterate through all elements in an array list.
+3. Write a Java program to insert an element into the array list at the first position.
+4. Write a Java program to retrieve an element (at a specified index) from a given array list.
+5. Write a Java program to update an array element by the given element.
+6. Write a Java program to remove the third element from an array list.
+7. Write a Java program to search for an element in an array list.
+8. Write a Java program to sort a given array list.
+9. Write a Java program to copy one array list into another.
+10. Write a Java program to shuffle elements in an array list.
+11. Write a Java program to reverse elements in an array list.
+12. Write a Java program to extract a portion of an array list.
+13. Write a Java program to compare two array lists.
+14. Write a Java program that swaps two elements in an array list.
+15. Write a Java program to join two array lists.
+16. Write a Java program to clone an array list to another array list.
+17. Write a Java program to empty an array list.
+18. Write a Java program to test whether an array list is empty or not.
+19. Write a Java program for trimming the capacity of an array list.
+20. Write a Java program to increase an array list size.
+21. Write a Java program to replace the second element of an ArrayList with the specified element.
+22. Write a Java program to print all the elements of an ArrayList using the elements' position.
+23. Write a Java program that creates an ArrayList of strings and adds 7 unique words to it. Then, prompt the user to enter a word and search the ArrayList for that word. If the word is found in the ArrayList, remove it and print the updated ArrayList. If the word is not found, add it to the ArrayList and print the updated ArrayList.
+24. Write a Java program that creates an ArrayList of integers and adds 20 random numbers between 1 and 50 to it. Then, find and print the three smallest numbers in the ArrayList. Additionally, remove all occurrences of the smallest number from the ArrayList and print the updated ArrayList.
+25. Problem: Write a Java program that creates a LinkedList of integers and does the following:
+i) Adds 10 random numbers between 1 and 50 to the LinkedList.
+ii) Prints the LinkedList.
+iii) Calculates and prints the sum of all the numbers in the LinkedList.
+iV) Removes all even numbers from the LinkedList.
+V) Prints the updated LinkedList.
+
+26. Write a Java program that creates two LinkedLists of strings and does the following:
+
+i)Adds the following strings to the first LinkedList: "apple", "banana", "orange", "kiwi", "grape".
+ii)Adds the following strings to the second LinkedList: "mango", "papaya", "strawberry", "pineapple", "watermelon".
+iii)Prints both LinkedLists.
+iV)Combines the two LinkedLists into a new LinkedList.
+V)Prints the new LinkedList.
+Vi)Sorts the new LinkedList in alphabetical order.
+Vii)Prints the sorted LinkedList.
+Viii)Removes all the fruits that start with the letter "p" from the sorted LinkedList.
+iX)Prints the updated LinkedList.
+
+-----------------------------LinkedList Exercises--------------------------------------
+
+1. Write a Java program to append the specified element to the end of a linked list.
+2. Write a Java program to iterate through all elements in a linked list.
+3. Write a Java program to iterate through all elements in a linked list starting at the specified position.
+4. Write a Java program to iterate a linked list in reverse order.
+5. Write a Java program to insert the specified element at the specified position in the linked list.
+6. Write a Java program to insert elements into the linked list at the first and last positions.
+7. Write a Java program to insert the specified element at the front of a linked list.
+8. Write a Java program to insert the specified element at the end of a linked list.
+9. Write a Java program to insert some elements at the specified position into a linked list.
+10. Write a Java program to get the first and last occurrence of the specified elements in a linked list.
+11. Write a Java program to display elements and their positions in a linked list.
+12. Write a Java program to remove a specified element from a linked list.
+13. Write a Java program to remove the first and last elements from a linked list.
+14. Write a Java program to remove all elements from a linked list.
+15. Write a Java program that swaps two elements in a linked list.
+16. Write a Java program to shuffle elements in a linked list.
+17. Write a Java program to join two linked lists.
+18. Write a Java program to copy a linked list to another linked list.
+19. Write a Java program to remove and return the first element of a linked list.
+20. Write a Java program to retrieve, but not remove, the first element of a linked list.
+21. Write a Java program to retrieve, but not remove, the last element of a linked list.
+22. Write a Java program to check if a particular element exists in a linked list.
+23. Write a Java program to convert a linked list to an array list.
+24. Write a Java program to compare two linked lists.
+25. Write a Java program to check if a linked list is empty or not.
+26. Write a Java program to replace an element in a linked list.
+
+-----------------------------Priority Queue-------------------------------------------------
+
+1. Write a Java program to create a priority queue, add some colors (strings) and print out the elements of the priority queue.
+2. Write a Java program to iterate through all elements in the priority queue.
+3. Write a Java program to add all the elements of a priority queue to another priority queue.
+4. Write a Java program to insert a given element into a priority queue.
+5. Write a Java program to remove all elements from a priority queue.
+6. Write a Java program to count the number of elements in a priority queue.
+7. Write a Java program to compare two priority queues.
+8. Write a Java program to retrieve the first element of the priority queue.
+9. Write a Java program to retrieve and remove the first element.
+10. Write a Java program to convert a priority queue to an array containing all its elements.
+11. Write a Java program to convert a Priority Queue element to string representations.
+12. Write a Java program to change priorityQueue to maximum priority queue.
