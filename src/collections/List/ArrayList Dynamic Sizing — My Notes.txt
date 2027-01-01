@@ -13,3 +13,7 @@ Story Add-On: The Tiffin Shop Bench
 
 Ramesh opens a small tiffin shop. Before the first customer arrives, he keeps zero seats ready so space is not wasted. The moment customer number 1 walks in, he puts out a 10-seat bench.
 Soon all 10 seats are full, and customer number 11 arrives. Ramesh checks the bench, sees no empty seat, and brings a new bench that is 1.5 times bigger (10 + 5 = 15 seats). He shifts all 10 customers onto the new 15-seat bench in the exact same order, seats customer 11, and leaves the old 10-seat bench in the corner for the scrap collector (Garbage Collector) to pick up later. Whenever 15 seats also fill up, he repeats the same trick (15 -> 22 -> 33).
+
+
+Internally, Java's ArrayList stores elements inside a regular Object array. When I create an empty ArrayList, it starts lazily at capacity zero, and on the very first add, Java allocates a default array of size ten.
+Once all ten slots fill up and I add the eleventh element, Java detects that the array is full and creates a new array that is 1.5 times bigger—so ten grows to fifteen using oldCapacity + (oldCapacity >> 1), unlike Vector, which doubles to twenty. It copies the existing elements over with Arrays.copyOf, switches the internal reference to the new array, and leaves the old array for the Garbage Collector to clean up. That same cycle repeats whenever capacity fills up, giving ArrayList dynamic sizing with amortized O(1) appends.
