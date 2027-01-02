@@ -1,0 +1,19 @@
+How ArrayList Works Internally (In My Words)
+
+• Uses an array inside: ArrayList internally stores all elements inside a normal Java array (Object[] elementData).
+• Lazy start (0 to 10): When we create an empty new ArrayList<>(), it starts with capacity 0. As soon as we add the 1st element, Java creates an array of default capacity 10.
+• When the array becomes full: Suppose we already added 10 elements and now at runtime we try to add the 11th element. Java checks and detects that the current array is full.
+• New bigger array (1.5x growth): Java creates a new bigger array by increasing the old capacity by 50% (1.5 times)—not double (20 happens in Vector, whereas ArrayList grows as 10 -> 15 -> 22 -> 33 -> 49).
+	• Formula: newCapacity = oldCapacity + (oldCapacity >> 1)
+• Copying old values: All existing elements from the old array are copied into the new bigger array in the same order using Arrays.copyOf() (which calls System.arraycopy()).
+• Old array cleanup: Java points ArrayList to the new array. Since nothing points to the old array anymore, Java's Garbage Collector (GC) deletes it automatically later.
+• Repeats whenever needed: Whenever the new capacity (15, then 22, and so on) also gets full, Java repeats the exact same steps. That is how ArrayList achieves dynamic size.
+
+Story Add-On: The Tiffin Shop Bench
+
+Ramesh opens a small tiffin shop. Before the first customer arrives, he keeps zero seats ready so space is not wasted. The moment customer number 1 walks in, he puts out a 10-seat bench.
+Soon all 10 seats are full, and customer number 11 arrives. Ramesh checks the bench, sees no empty seat, and brings a new bench that is 1.5 times bigger (10 + 5 = 15 seats). He shifts all 10 customers onto the new 15-seat bench in the exact same order, seats customer 11, and leaves the old 10-seat bench in the corner for the scrap collector (Garbage Collector) to pick up later. Whenever 15 seats also fill up, he repeats the same trick (15 -> 22 -> 33).
+
+
+Internally, Java's ArrayList stores elements inside a regular Object array. When I create an empty ArrayList, it starts lazily at capacity zero, and on the very first add, Java allocates a default array of size ten.
+Once all ten slots fill up and I add the eleventh element, Java detects that the array is full and creates a new array that is 1.5 times bigger—so ten grows to fifteen using oldCapacity + (oldCapacity >> 1), unlike Vector, which doubles to twenty. It copies the existing elements over with Arrays.copyOf, switches the internal reference to the new array, and leaves the old array for the Garbage Collector to clean up. That same cycle repeats whenever capacity fills up, giving ArrayList dynamic sizing with amortized O(1) appends.

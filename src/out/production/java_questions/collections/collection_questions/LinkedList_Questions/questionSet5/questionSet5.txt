@@ -1,0 +1,6 @@
+21. Write a Java program to retrieve, but not remove, the last element of a linked list.
+22. Write a Java program to check if a particular element exists in a linked list.
+23. Write a Java program to convert a linked list to an array list.
+24. Write a Java program to compare two linked lists.
+25. Write a Java program to check if a linked list is empty or not.
+26. Write a Java program to replace an element in a linked list.

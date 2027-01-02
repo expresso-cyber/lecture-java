@@ -1,0 +1,5 @@
+11. Write a Java program to display elements and their positions in a linked list.
+12. Write a Java program to remove a specified element from a linked list.
+13. Write a Java program to remove the first and last elements from a linked list.
+14. Write a Java program to remove all elements from a linked list.
+15. Write a Java program that swaps two elements in a linked list.

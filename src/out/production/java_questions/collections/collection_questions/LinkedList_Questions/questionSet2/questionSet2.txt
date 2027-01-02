@@ -1,0 +1,5 @@
+6. Write a Java program to insert elements into the linked list at the first and last positions.
+7. Write a Java program to insert the specified element at the front of a linked list.
+8. Write a Java program to insert the specified element at the end of a linked list.
+9. Write a Java program to insert some elements at the specified position into a linked list.
+10. Write a Java program to get the first and last occurrence of the specified elements in a linked list.

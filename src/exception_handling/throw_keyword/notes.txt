@@ -1,0 +1,7 @@
+throw keyword is used to create the Exception (Inbuilt exception or by creating a class which extends RuntimeExceptionClass.
+
+system.exit() is the only case where finally block will not execute
+
+we can handle compile time exception in two ways:
+1) throws
+2) try/catch

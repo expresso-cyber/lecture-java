@@ -1,0 +1,8 @@
+# Threads
+=> There are two ways to create thread in java
+Runnable Interface
+Thread Class
+
+# when to use Thread class and when to  use Runnable Interface
+=> if one class extends another class then in that case we will use implements Runnable
+And the case in which we want to extend the class only one time to implement thread we can use extends Thread

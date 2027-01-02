@@ -1,0 +1,5 @@
+16. Write a Java program to shuffle elements in a linked list.
+17. Write a Java program to join two linked lists.
+18. Write a Java program to copy a linked list to another linked list.
+19. Write a Java program to remove and return the first element of a linked list.
+20. Write a Java program to retrieve, but not remove, the first element of a linked list.
