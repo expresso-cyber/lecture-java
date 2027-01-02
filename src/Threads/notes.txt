@@ -6,3 +6,20 @@ Thread Class
 # when to use Thread class and when to  use Runnable Interface
 => if one class extends another class then in that case we will use implements Runnable
 And the case in which we want to extend the class only one time to implement thread we can use extends Thread
+
+
+# task:
+name, age , email , address and gender get from user
+total user will be 10
+
+take all input value from the current user
+
+then ask for the second user inputs ask till the user 10 details
+
+then ask what do you want?
+A) All name
+B) All email
+C) All address
+D) All age
+E) All gender
+F) ALl data in a structured format
